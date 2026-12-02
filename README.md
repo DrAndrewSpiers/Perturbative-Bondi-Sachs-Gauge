@@ -18,7 +18,7 @@ Title: The Bondi--Sachs Gauge, BMS Frame, and Memory in Black Hole Perturbation 
 Authors: Andrew Spiers, Jordan Moxon and Adam Pound
 Year: 2025
 
-Preferably, also cite this notebook
+Please, also this notebook, https://doi.org/10.5281/zenodo.24750973
 
 
 License:
